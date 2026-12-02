@@ -7,7 +7,7 @@ public class Schaltjahr {
 		System.out.println("1960 war ein Schaltjahr: " + schaltjahrTest(1960));
 		System.out.println("2025 war ein Schaltjahr: " + schaltjahrTest(2025));
 		System.out.println("1967 war ein Schaltjahr: " + schaltjahrTest(1967));
-		System.out.println("1590 war ein Schaltjahr: " + schaltjahrTest(1590));
+		System.out.println("1590 war ein Schaltjahr: " + schaltjahrTest(1590))
 
 
 	}
